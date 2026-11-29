@@ -169,3 +169,8 @@ menu bar, `ARTFRAMER_DUMP_VIEWS=1` prints the view hierarchy. Example:
 The files in `Presets/` must stay identical to the presets defined in
 `BuiltInPresets.swift` (checked by the tests); after a change:
 `for p in $(dist/artframe --list-presets | cut -d' ' -f1); do dist/artframe --print-preset $p > Presets/$p.json; done`.
+
+
+## License
+
+MIT — see [LICENSE](LICENSE).
