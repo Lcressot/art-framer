@@ -1,0 +1,59 @@
+{
+  "border" : {
+    "bevel" : {
+      "unit" : "percent",
+      "value" : 0.5
+    },
+    "bevelRelief" : 0.2,
+    "color" : "#141414",
+    "horizontal" : {
+      "unit" : "percent",
+      "value" : 10
+    },
+    "kind" : "flat",
+    "mode" : "uniform",
+    "uniform" : {
+      "unit" : "percent",
+      "value" : 8
+    },
+    "vertical" : {
+      "unit" : "percent",
+      "value" : 10
+    }
+  },
+  "export" : {
+    "format" : "jpeg",
+    "jpegQuality" : 92
+  },
+  "frame" : {
+    "color" : "#050505",
+    "enabled" : true,
+    "relief" : 0.12,
+    "width" : {
+      "unit" : "percent",
+      "value" : 2
+    }
+  },
+  "shadow" : {
+    "blur" : {
+      "unit" : "percent",
+      "value" : 1
+    },
+    "color" : "#000000",
+    "enabled" : false,
+    "offsetX" : {
+      "unit" : "percent",
+      "value" : 0.5
+    },
+    "offsetY" : {
+      "unit" : "percent",
+      "value" : 0.5
+    },
+    "opacity" : 0.5,
+    "spread" : {
+      "unit" : "px",
+      "value" : 0
+    }
+  },
+  "version" : 2
+}
